@@ -287,7 +287,7 @@ function BrandMark({ compact = false }) {
           Kala Coffee
         </span>
         {!compact && (
-          <span className="mt-1 text-xs font-medium tracking-wide text-[#E8DCC8]">
+          <span className="mt-1 text-[13px] font-semibold tracking-wide text-[#F7F0E6]">
             Specialty Coffee
           </span>
         )}
@@ -856,7 +856,7 @@ export default function App() {
         </div>
 
         {/* Tentang Kami */}
-        <section id="tentang" className="bg-[#F7F0E6] py-20 sm:py-28">
+        <section id="tentang" className="bg-[#F7F0E6] pb-20 pt-12 sm:pb-24 sm:pt-16">
           <div className="mx-auto max-w-7xl px-5 sm:px-8">
             <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
               {/* Photo Column */}
@@ -909,8 +909,8 @@ export default function App() {
                     return (
                       <Reveal key={val.title} delay={idx * 90}>
                         <div className="h-full rounded-2xl border border-[#1E140F]/8 bg-[#E8DCC8]/75 p-5 transition-all duration-300 hover:-translate-y-1 hover:bg-[#E8DCC8] hover:shadow-md hover:shadow-[#1E140F]/8">
-                          <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#1E140F] text-[#C08A3E]">
-                            <Icon className="h-5 w-5" />
+                          <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#1E140F] text-[#C08A3E]">
+                            <Icon className="h-6 w-6" />
                           </span>
                           <h3 className="mt-4 font-display text-lg font-semibold text-[#1E140F]">
                             {val.title}
